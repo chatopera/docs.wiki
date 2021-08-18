@@ -170,7 +170,7 @@ this.message.tags = ["nis","ude1","vi","n"]
 
 # English / 英语
 
-| Tag | Description | Examples |
+| tag | description | examples |
 | --- | --- | --- |
 | CC |  Coord Conjuncn| and,but,or |
 | CD |  Cardinal number| one,two |
@@ -216,3 +216,30 @@ this.message.tags = ["nis","ude1","vi","n"]
 | " | quote| " |
 | ( | Left paren| ( |
 | ) | Right paren| ) |
+
+# 日语 / Japanese
+
+| tag | 説明 |
+| --- | --- |
+| N | 名詞 # Noun |
+| PRO | 代名詞  # Pronoun |
+| DT | 連体詞  # Adjectival determiner |
+| V | 動詞  # Verb |
+| ADJ | 形容詞 # Adjective |
+| ADJV | 形状詞  # Adjectival verb |
+| ADV | 副詞  # Adverb |
+| PRT | 助詞  # Particle |
+| AUXV | 助動詞  # Auxiliary verb |
+| PUNCT | 補助記号  # Punctuation |
+| SYM | 記号  # Symbol |
+| SUF | 接尾辞  # Suffix |
+| PRE | 接頭辞  # Prefix |
+| TAIL | 語尾  # Word tail (conjugation) |
+| CC | 接続詞  # Conjunction |
+| PRP | 代名詞  # Pronoun |
+| URL | URL  # URL |
+| ENG | 英単語  # English word |
+| FIL | 言いよどみ  # Filler |
+| MSP | web誤脱  # Misspelling |
+| INT | 感動詞  # Interjection |
+| KYTEA_JA_DEFAULT_TAG | 新規未知語  # Unclassified unknown word |
