@@ -14,6 +14,8 @@ this.message.tags = ["nis","ude1","vi","n"]
 
 * [English / 英语](#english--英语)
 
+* [日语 / Japanese](#日语--japanese)
+
 # 中文
 包括简体中文和繁体中文，使用的词性标注集。
 
