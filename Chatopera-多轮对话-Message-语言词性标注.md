@@ -12,7 +12,7 @@ this.message.tags = ["nis","ude1","vi","n"]
 
 * [中文 / Chinese](#中文)
 
-* [English / 英语](# English / 英语)
+* [English / 英语](#english--英语)
 
 # 中文
 包括简体中文和繁体中文，使用的词性标注集。
