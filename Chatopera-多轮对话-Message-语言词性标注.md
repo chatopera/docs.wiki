@@ -1,3 +1,17 @@
+# 哪里使用
+在 Chatopera 机器人平台中，多轮对话模块，使用[函数](https://docs.chatopera.com/products/chatbot-platform/conversation/function.html#%E5%87%BD%E6%95%B0)处理请求和回复时，支持在函数中，使用 `this.message.words` 和 `this.message.tags` 访问经过自然语言处理的输入文本信息。
+
+比如输入：商场的开门时间。那么，则有
+```
+this.message.words = ["商场","的","开门","时间"];
+this.message.tags = ["nis","ude1","vi","n"]
+```
+
+针对，不同的语言，tags 所使用的定义集合是不一样的。以下正是说明不同语言，Chatopera 机器人平台使用的词性标注集合。
+
+
+* [中文](#中文)
+
 # 中文
 包括简体中文和繁体中文，使用的词性标注集。
 
